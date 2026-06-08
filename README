@@ -1,0 +1,54 @@
+# Student Performance Analytics System
+
+## Overview
+
+Student Performance Analytics System is a Java Swing desktop application developed to manage student records and analyze academic performance efficiently.
+
+The application allows users to add, update, search, and delete student records while automatically generating performance insights such as average score, highest score, lowest score, and top performer details.
+
+## Features
+
+* Add Student Records
+* Update Student Information
+* Delete Student Records
+* Search Student by ID
+* Grade Classification
+* Pass/Fail Status
+* Performance Analytics Dashboard
+* Full Summary Report
+* CSV Report Export
+* Automatic Data Save & Load
+* Professional Swing GUI
+
+## Technologies Used
+
+* Java
+* Java Swing
+* OOP Concepts
+* ArrayList
+* File Handling
+* Serialization
+* CSV Export
+
+## Learning Outcomes
+
+* Object-Oriented Programming
+* GUI Development using Swing
+* Data Persistence
+* Event Handling
+* File Operations
+* Data Analysis
+
+## Future Enhancements
+
+* Database Integration
+* Graphical Charts
+* PDF Report Generation
+* Login Authentication
+* Cloud Storage
+
+## Author
+
+Lakshmi Priya Saravanan
+
+CodeAlpha Java Programming Internship Project
